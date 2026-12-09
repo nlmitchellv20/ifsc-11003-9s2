@@ -11,6 +11,9 @@ html {
 /* ---------------Responsive Images----------------- */
 img{
   max-width: 100%;
+  width: 500px;
+  height: 300px;
+  object-fit: cover;
 }
  
 /* Skip link utility: hidden until focused */
@@ -121,7 +124,7 @@ nav.primary ul li a:hover{
 }
 
 #content p {
-  line-height: 2.5;
+  line-height: 2.0;
   color: #ffffff;
 }
 
