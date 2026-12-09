@@ -190,34 +190,36 @@ nav.primary ul li a:hover{
   box-shadow:5px 5px 40px #9c5015;
 }
 
-#practice table {
+table {
   box-shadow:5px 5px 40px #9c5015;
   table-layout: fixed;
   width: 100%;
   border-collapse: collapse;
 }
 
-#practice table caption {
+table caption {
+  border-top:#9c5015 1px dotted;
+  padding-top: 20px;
   font-size: 1.25rem;
   font-weight: bold;
   margin-bottom: 10px;
 }
 
-#practice th {
+th {
   background-color: #584e5d;
   text-shadow: 2px 2px 20px #9c5015;
   color: #ffffff;
 }
 
-#practice tr:nth-child(even) {
-  background-color: #e1dfe1;
+tr:nth-child(even) {
+  background-color: #565456;
 }
 
-#practice tr:hover {
+tr:hover {
   background-color: #817f81;
 }
 
-#practice th, #practice td {
+th, td {
   border: 1px solid #9c5015;
   padding: 5px;
   text-align: center;
