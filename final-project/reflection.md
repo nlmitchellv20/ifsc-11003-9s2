@@ -1,4 +1,5 @@
-# Final Project | Reflection
+# Final Project | Reflection 
+#### NOTE: This is a copy of the assignment submitted via Blackboard.
 
 ## Reflection Questions
 
