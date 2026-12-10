@@ -13,6 +13,8 @@ In the head, I included all important tags, such as the head, header, nav, main,
 I decided to do the current and local date, time, and temperature. JS was a bit challenging to understand, and I had already spent a lot of time trying to write the code (with assistance), so I kept it simple yet effective.
 
 ### 4. What feedback did you receive from users? 
+I took rough notes from my discussions with those who I asked to review the draft and listed those below. 
+
 - The header should be a little smaller so that the page's background image could be more visible. 
 - The link color needed to be changed to sync up with the color theme of my pages. 
 - The images on the Explore page were different sizes. 
